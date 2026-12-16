@@ -129,7 +129,8 @@
                 <div class="control"><input class="input" type="text" id="town-postcode" name="town-postcode" required></div></div>
  
               <div class="field"><label class="label" for="phone">5. Contact telephone number *</label>
-                <div class="control"><input class="input" type="tel" id="phone" name="phone" required autocomplete="tel"></div></div>
+                <div class="control"><input class="input" type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="e.g., 01234 567890"  pattern="(\+?[0-9][0-9\s().-]{8,18})"
+                  title="Please enter a valid telephone number, including your country code if applicable."></div></div>
  
               <div class="field"><label class="label" for="email">6. Email address *</label>
                 <div class="control"><input class="input" type="email" id="email" name="email" required autocomplete="email"></div></div>
@@ -283,6 +284,7 @@
               <div class="field"><label class="label" for="food-types">5.4 What food and drink will you be serving?</label>
                 <div class="control"><textarea class="textarea" id="food-types" name="food-types" rows="3" required></textarea></div>
                 <p class="help">A full menu and price list can be emailed to info@cicfestuk.com.</p></div>
+                <p class="help">Fill N/A if not applicable</p></div>
  
               <div class="field"><label class="label">5.5 Which of these options do you offer?</label>
                 <div class="control radio-list">
@@ -313,7 +315,7 @@
                 <div class="control"><textarea class="textarea" id="handwash" name="handwash-facilities" rows="2"></textarea></div></div>
  
               <div class="field"><label class="label" for="oil-frying">5.10 Will you use deep frying? If yes, how much oil will you carry?</label>
-                <div class="control"><input class="input" type="text" id="oil-frying" name="oil-frying" required></div></div>
+                <div class="control"><input class="input" type="text" id="oil-frying" name="oil-frying" ></div></div>
                 <p class="help">Fill N/A if not applicable</p></div>
  
               <div class="field"><label class="label" for="oil-disposal">5.11 If you use cooking oil, how will you dispose of it? *</label>
