@@ -22,7 +22,7 @@
       "description": "CIC Fest UK is a community festival celebrating culture, music, food, entertainment, and local engagement across the UK."
     }
   </script>
-  <title>CICFEST UK </title>
+  <title>Vendor Applications | CICFEST UK</title>
   <!-- Logo icon  -->
    <link rel="icon" type="image/png" href="res/logo.png">
   <!-- Bulma Setup -->
@@ -82,50 +82,284 @@
         <span class="s2"></span>
         <span class="s3"></span>
     </div>
-
-  <!-- VENDOR APPLICATION -->
+   <!-- ////////////////////////////////////////////////////
+       VENDOR APPLICATION
+  //////////////////////////////////////////////////// -->
   <section class="section">
     <div class="container">
       <div class="columns is-centered">
         <div class="column is-7">
-
-          <div class="box has-text-centered">
-
-            <p class="is-size-6 has-text-weight-semibold mb-3">
-              CICFEST UK
+ 
+          <div class="box vendor-box">
+ 
+            <p class="is-size-6 has-text-weight-semibold mb-3 has-text-centered">CICFESTUK 2027</p>
+            <h1 class="title is-2 has-text-centered">Vendor Application Form</h1>
+            <p class="mb-3">
+              Thank you for your interest in becoming a vendor at CICFESTUK2027.
+              We welcome applications from food, drinks, fashion, beauty, retail, artisans, community organisations and service providers.
             </p>
-
-            <h1 class="title is-2">
-              Vendor Applications
-            </h1>
-
-            <h2 class="subtitle is-4">
-              Coming Soon
-            </h2>
-
-            <p class="mb-5">
-              Thank you for your interest in becoming a vendor at CICFESTUK.
-              Our vendor application form is currently being prepared and
-              applications will open soon.
-            </p>
-
-
-
             <div class="notification is-light">
-              <strong>Interested ?</strong>
-              <br>
-              If you are interested, please keep an
-              eye on our website and social media for the application launch.
+              <strong>Festival date:</strong> 24 July 2027<br>
+              <strong>Location:</strong> Milton Keynes, United Kingdom<br>
+              <strong>Application status:</strong> Application does not guarantee a pitch.
             </div>
-
-            <div class="buttons is-centered mt-5">
-              <a href="index.html" class="button is-primary">
-                Back to Home
-              </a>
+            <div class="notification is-light">
+              <strong>Before Applying</strong><br>
+              All vendors must comply with applicable UK laws, local authority regulations, and festival guidelines.
+              <a href="#vendor-requirements">Things you may need for your application</a> below.
             </div>
-
+ 
+            <form name="vendor-application" method="POST" action="formreceived.html" data-netlify="true" data-netlify-honeypot="bot-field" enctype="multipart/form-data">
+              <input type="hidden" name="form-name" value="vendor-application" />
+              <p hidden><label>Don't fill this out: <input name="bot-field" /></label></p>
+ 
+              <!-- SECTION 1 -->
+              <h2 class="form-section-title">Section 1: Applicant and business details</h2>
+ 
+              <div class="field"><label class="label" for="full-name">1. Full name of applicant *</label>
+                <div class="control"><input class="input" type="text" id="full-name" name="full-name" required autocomplete="name"></div></div>
+ 
+              <div class="field"><label class="label" for="business-name">2. Business or trading name *</label>
+                <div class="control"><input class="input" type="text" id="business-name" name="business-name" required></div></div>
+ 
+              <div class="field"><label class="label" for="address">3. Business address *</label>
+                <div class="control"><input class="input" type="text" id="address" name="address" required autocomplete="street-address"></div></div>
+ 
+              <div class="field"><label class="label" for="town-postcode">4. Town/city and postcode *</label>
+                <div class="control"><input class="input" type="text" id="town-postcode" name="town-postcode" required></div></div>
+ 
+              <div class="field"><label class="label" for="phone">5. Contact telephone number *</label>
+                <div class="control"><input class="input" type="tel" id="phone" name="phone" required autocomplete="tel"></div></div>
+ 
+              <div class="field"><label class="label" for="email">6. Email address *</label>
+                <div class="control"><input class="input" type="email" id="email" name="email" required autocomplete="email"></div></div>
+ 
+              <div class="field"><label class="label" for="links">7. Website or social media links</label>
+                <div class="control"><input class="input" type="text" id="links" name="links"></div></div>
+ 
+              <div class="field"><label class="label">8. Business type</label>
+                <div class="control radio-list">
+                  <label class="radio"><input type="radio" name="business-type" value="Sole trader"> Sole trader</label>
+                  <label class="radio"><input type="radio" name="business-type" value="Limited company"> Limited company</label>
+                  <label class="radio"><input type="radio" name="business-type" value="Partnership"> Partnership</label>
+                  <label class="radio"><input type="radio" name="business-type" value="Community organisation or charity"> Community organisation or charity</label>
+                  <label class="radio"><input type="radio" name="business-type" value="Other"> Other</label>
+                </div></div>
+ 
+              <div class="field"><label class="label" for="company-number">9. Company registration number, if applicable</label>
+                <div class="control"><input class="input" type="text" id="company-number" name="company-number"></div></div>
+ 
+              <div class="field"><label class="label" for="description">10. Brief description of your business *</label>
+                <div class="control"><textarea class="textarea" id="description" name="description" rows="4" required></textarea></div></div>
+ 
+              <div class="field"><label class="label" for="trading-length">11. How long have you been trading?</label>
+                <div class="control"><input class="input" type="text" id="trading-length" name="trading-length"></div></div>
+ 
+              <div class="field"><label class="label">12. Have you traded at festivals or public events before?</label>
+                <div class="control radio-list">
+                  <label class="radio"><input type="radio" name="festival-experience" value="Yes"> Yes</label>
+                  <label class="radio"><input type="radio" name="festival-experience" value="No"> No</label>
+                </div></div>
+ 
+              <div class="field"><label class="label" for="heard-from">13. How did you hear about CICFESTUK2027?</label>
+                <div class="control"><input class="input" type="text" id="heard-from" name="heard-from"></div></div>
+ 
+              <!-- SECTION 2 -->
+              <h2 class="form-section-title">Section 2: Vendor category</h2>
+ 
+              <div class="field"><label class="label">Please select your main category. *</label>
+                <div class="control radio-list">
+                  <label class="radio"><input type="radio" name="category" value="Hot food" required> Hot food</label>
+                  <label class="radio"><input type="radio" name="category" value="Grilling"> Grilling</label>
+                  <label class="radio"><input type="radio" name="category" value="Snacks and desserts"> Snacks and desserts</label>
+                  <label class="radio"><input type="radio" name="category" value="Drinks and refreshments"> Drinks and refreshments</label>
+                  <label class="radio"><input type="radio" name="category" value="Food products and packaged goods"> Food products and packaged goods</label>
+                  <label class="radio"><input type="radio" name="category" value="Clothing and fashion"> Clothing and fashion</label>
+                  <label class="radio"><input type="radio" name="category" value="Jewellery and accessories"> Jewellery and accessories</label>
+                  <label class="radio"><input type="radio" name="category" value="Beauty and cosmetics"> Beauty and cosmetics</label>
+                  <label class="radio"><input type="radio" name="category" value="Arts, crafts and handmade products"> Arts, crafts and handmade products</label>
+                  <label class="radio"><input type="radio" name="category" value="General retail"> General retail</label>
+                  <label class="radio"><input type="radio" name="category" value="Community organisation or charity"> Community organisation or charity</label>
+                  <label class="radio"><input type="radio" name="category" value="Business services"> Business services</label>
+                  <label class="radio"><input type="radio" name="category" value="Alcohol sales"> Alcohol sales</label>
+                  <label class="radio"><input type="radio" name="category" value="Other"> Other (please specify below)</label>
+                </div></div>
+ 
+              <div class="field"><label class="label" for="category-other">If other, please specify</label>
+                <div class="control"><input class="input" type="text" id="category-other" name="category-other"></div></div>
+ 
+              <!-- SECTION 3 -->
+              <h2 class="form-section-title">Section 3: Stall and space requirements</h2>
+              <p class="mb-3">All power, gas, cooking equipment, vehicles and structures must be declared and approved before the event.</p>
+ 
+              <div class="field"><label class="label">3.1 What type of setup will you use? *</label>
+                <div class="control radio-list">
+                  <label class="radio"><input type="radio" name="setup-type" value="Festival stall or gazebo" required> Festival stall or gazebo</label>
+                  <label class="radio"><input type="radio" name="setup-type" value="Table and display"> Table and display</label>
+                  <label class="radio"><input type="radio" name="setup-type" value="Food truck"> Food truck</label>
+                  <label class="radio"><input type="radio" name="setup-type" value="Catering trailer"> Catering trailer</label>
+                  <label class="radio"><input type="radio" name="setup-type" value="Other"> Other</label>
+                </div></div>
+ 
+              <div class="field"><label class="label">3.2 What pitch size do you require? *</label>
+                <div class="control radio-list">
+                  <label class="radio"><input type="radio" name="pitch-size" value="3m x 3m" required> 3m × 3m</label>
+                  <label class="radio"><input type="radio" name="pitch-size" value="6m x 6m"> 6m × 6m</label>
+                </div>
+ 
+              <div class="field"><label class="label">3.3 Will you be using a vehicle (such as a food truck, trailer or van) on your pitch?</label>
+                <div class="control radio-list">
+                  <label class="radio"><input type="radio" name="using-vehicle" value="Yes"> Yes</label>
+                  <label class="radio"><input type="radio" name="using-vehicle" value="No"> No</label>
+                </div>
+              </div>
+ 
+              <div class="field"><label class="label">3.4 Will you require electricity? *</label>
+                <div class="control radio-list">
+                  <label class="radio"><input type="radio" name="electricity" value="No" required> No</label>
+                  <label class="radio"><input type="radio" name="electricity" value="Yes"> Yes</label>
+                </div></div>
+ 
+              <div class="field"><label class="label">If yes, what type of connection?</label>
+                <div class="control radio-list">
+                  <label class="radio"><input type="radio" name="power-type" value="Standard socket"> Standard socket</label>
+                  <label class="radio"><input type="radio" name="power-type" value="Higher-power connection"> Higher-power connection</label>
+                  <label class="radio"><input type="radio" name="power-type" value="Other"> Other (specify below)</label>
+                </div>
+                <div class="control mt-2"><input class="input" type="text" name="power-other" placeholder="If other, please specify" aria-label="Other power requirement"></div></div>
+ 
+              <div class="field"><label class="label" for="appliances">3.5 List every electrical appliance you intend to use and its wattage.</label>
+                <div class="control"><textarea class="textarea" id="appliances" name="appliances" rows="4" placeholder="e.g. Fridge, 150W; Deep fat fryer, 3000W"></textarea></div>
+                <p class="help">Please include fridges, freezers, lighting, card machines and anything else that plugs in.</p></div>
+ 
+              <div class="field"><label class="label">3.6 Will you use any of the following?</label>
+                <div class="control radio-list">
+                  <label class="checkbox"><input type="checkbox" name="cooking-equipment[]" value="LPG or gas"> LPG or gas</label>
+                  <label class="checkbox"><input type="checkbox" name="cooking-equipment[]" value="Generator"> Generator</label>
+                  <label class="checkbox"><input type="checkbox" name="cooking-equipment[]" value="BBQ or charcoal"> BBQ or charcoal</label>
+                  <label class="checkbox"><input type="checkbox" name="cooking-equipment[]" value="Other cooking equipment"> Other cooking equipment</label>
+                  <label class="checkbox"><input type="checkbox" name="cooking-equipment[]" value="None of these"> None of these</label>
+                </div>
+                <div class="control mt-2"><input class="input" type="text" name="cooking-details" placeholder="Give details (type, size, fuel)" aria-label="Cooking equipment details"></div></div>
+ 
+              <div class="field"><label class="label">3.7 If you use electrical equipment, gas, hot surfaces or cooking equipment, will you have suitable firefighting equipment at your stall?</label>
+                <div class="control radio-list">
+                  <label class="radio"><input type="radio" name="firefighting-equipment" value="Yes"> Yes</label>
+                  <label class="radio"><input type="radio" name="firefighting-equipment" value="No"> No</label>
+                  <label class="radio"><input type="radio" name="firefighting-equipment" value="Not applicable"> Not applicable</label>
+                </div></div>
+ 
+              <!-- SECTION 4 -->
+              <h2 class="form-section-title">Section 4: Insurance and safety (all vendors)</h2>
+              <p class="mb-3">Please confirm and provide the relevant documents. The festival may request additional documents based on your activity, the equipment you use or council and venue requirements.</p>
+ 
+              <div class="field"><label class="label">4.1 Do you hold valid public liability insurance? *</label>
+                <div class="control radio-list">
+                  <label class="radio"><input type="radio" name="public-liability" value="Yes" required> Yes</label>
+                  <label class="radio"><input type="radio" name="public-liability" value="No"> No</label>
+                </div></div>
+ 
+              <div class="field"><label class="label" for="cover-level">4.2 Level of cover</label>
+                <div class="control"><input class="input" type="text" id="cover-level" name="cover-level" placeholder="e.g. £5 million"></div></div>
+ 
+              <div class="field"><label class="label" for="policy-expiry">4.3 Policy expiry date</label>
+                <div class="control"><input class="input" type="date" id="policy-expiry" name="policy-expiry"></div></div>
+ 
+              <div class="field"><label class="label" for="risk-assessment">4.5 Upload your risk assessment covering your proposed activities and equipment</label>
+                <div class="control"><input class="input" type="file" id="risk-assessment" name="risk-assessment" accept=".pdf,.doc,.docx,image/*"></div>
+                <p class="help">Too large to upload? Email it to info@cicfestuk.com with your business name in the subject.</p></div>
+ 
+              <div class="field"><label class="label" for="waste-plan">4.6 How will you manage waste and keep your pitch clean? *</label>
+                <div class="control"><textarea class="textarea" id="waste-plan" name="waste-plan" rows="3" required></textarea></div></div>
+ 
+              <div class="field"><label class="label" for="safety-certs">4.7 Provide any relevant inspection certificates or safety documentation</label>
+                <div class="control"><input class="input" type="file" id="safety-certs" name="safety-certificates" accept=".pdf,image/*" multiple></div>
+                <p class="help">For example: electrical (PAT) test certificate, gas safety certificate.</p></div>
+ 
+              <!-- SECTION 5 -->
+              <h2 class="form-section-title">Section 5: Food and drink vendors only</h2>
+              <p class="mb-3">Skip this section if you are not selling food or drink.</p>
+ 
+              <div class="field"><label class="label" for="food-types">5.4 What food and drink will you be serving?</label>
+                <div class="control"><textarea class="textarea" id="food-types" name="food-types" rows="3" required></textarea></div>
+                <p class="help">A full menu and price list can be emailed to info@cicfestuk.com.</p></div>
+ 
+              <div class="field"><label class="label">5.5 Which of these options do you offer?</label>
+                <div class="control radio-list">
+                  <label class="checkbox"><input type="checkbox" name="dietary-options[]" value="Vegan"> Vegan</label>
+                  <label class="checkbox"><input type="checkbox" name="dietary-options[]" value="Vegetarian"> Vegetarian</label>
+                  <label class="checkbox"><input type="checkbox" name="dietary-options[]" value="Halal"> Halal</label>
+                  <label class="checkbox"><input type="checkbox" name="dietary-options[]" value="Gluten free"> Gluten free</label>
+                  <label class="checkbox"><input type="checkbox" name="dietary-options[]" value="Dairy free"> Dairy free</label>
+                  <label class="checkbox"><input type="checkbox" name="dietary-options[]" value="Nut free"> Nut free</label>
+                </div></div>
+ 
+              <div class="field"><label class="label">5.6 Will allergen information be displayed for all your products?</label>
+                <div class="control radio-list">
+                  <label class="radio"><input type="radio" name="allergen-info" value="Yes"> Yes</label>
+                  <label class="radio"><input type="radio" name="allergen-info" value="No"> No</label>
+                </div></div>
+ 
+              <div class="field"><label class="label">5.7 Is all food prepared and cooked on your stall?</label>
+                <div class="control radio-list">
+                  <label class="radio"><input type="radio" name="cooked-on-stall" value="Yes"> Yes</label>
+                  <label class="radio"><input type="radio" name="cooked-on-stall" value="No"> No</label>
+                </div></div>
+ 
+              <div class="field"><label class="label" for="refrigeration">5.8 Does any food need refrigeration? If yes, how will you keep it cold?</label>
+                <div class="control"><textarea class="textarea" id="refrigeration" name="refrigeration" rows="2"></textarea></div></div>
+ 
+              <div class="field"><label class="label" for="handwash">5.9 What handwashing and equipment-washing facilities will you have on your stall?</label>
+                <div class="control"><textarea class="textarea" id="handwash" name="handwash-facilities" rows="2"></textarea></div></div>
+ 
+              <div class="field"><label class="label" for="oil-frying">5.10 Will you use deep frying? If yes, how much oil will you carry?</label>
+                <div class="control"><input class="input" type="text" id="oil-frying" name="oil-frying" required></div></div>
+                <p class="help">Fill N/A if not applicable</p></div>
+ 
+              <div class="field"><label class="label" for="oil-disposal">5.11 If you use cooking oil, how will you dispose of it? *</label>
+                <div class="control"><input class="input" type="text" id="oil-disposal" name="oil-disposal" required></div></div>
+                <p class="help">Fill N/A if not applicable</p></div>
+ 
+              <!-- SECTION 6 -->
+              <h2 class="form-section-title">Section 6: Alcohol vendors</h2>
+              <p class="mb-3">Complete this section if you will sell any alcohol, even alongside other products.</p>
+ 
+              <div class="field"><label class="label">6.1 What type of alcohol sales do you plan?</label>
+                <div class="control radio-list">
+                  <label class="radio"><input type="radio" name="alcohol-sales-type" value="On sales (drunk on site)"> On sales (drunk on site)</label>
+                  <label class="radio"><input type="radio" name="alcohol-sales-type" value="Off sales (taken away sealed)"> Off sales (taken away sealed)</label>
+                </div></div>
+ 
+              <div class="field"><label class="label">6.2 Licensing</label>
+                <div class="control radio-list">
+                  <label class="radio"><input type="radio" name="alcohol-licence" value="I hold a premises or personal licence"> I hold a premises or personal licence</label>
+                  <label class="radio"><input type="radio" name="alcohol-licence" value="I will apply for a Temporary Event Notice"> I will apply for a Temporary Event Notice (TEN)</label>
+                </div></div>
+ 
+              <div class="field"><div class="control">
+                <label class="checkbox"><input type="checkbox" name="challenge-25" value="Agreed" required> I confirm that I will operate a Challenge 25 policy.*</label>
+              </div></div>
+ 
+              <!-- SECTION 7 -->
+              <h2 class="form-section-title">Section 7: Declaration</h2>
+ 
+              <div class="field"><div class="control radio-list">
+                <label class="checkbox"><input type="checkbox" name="declaration-accurate" value="Agreed" required> I confirm that the information in this application is accurate. *</label>
+                <label class="checkbox"><input type="checkbox" name="declaration-declared" value="Agreed" required> I understand that all power, gas, cooking equipment, vehicles and structures must be declared and approved before the event. *</label>
+                <label class="checkbox"><input type="checkbox" name="declaration-terms" value="Agreed" required> I have read and agree to the <a href="res/CICFESTUK2027-Vendor-Terms-and-Conditions.pdf" target="_blank" rel="noopener">Terms and Conditions</a>. *</label>
+                <label class="checkbox"><input type="checkbox" name="declaration-data" value="Agreed" required> I agree to CICFEST UK keeping and using my details to contact me about the festival. *</label>
+              </div></div>
+ 
+              <div class="field"><label class="label" for="signature">Type your full name as your signature *</label>
+                <div class="control"><input class="input" type="text" id="signature" name="signature" required></div></div>
+ 
+              <div class="field"><label class="label" for="signed-date">Date *</label>
+                <div class="control"><input class="input" type="date" id="signed-date" name="signed-date" required></div></div>
+ 
+              <button type="submit" class="button is-primary is-medium vendor-submit">Submit application</button>
+            </form>
+ 
           </div>
-
         </div>
       </div>
     </div>

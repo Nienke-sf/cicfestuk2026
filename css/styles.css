@@ -1,6 +1,5 @@
 /* =====================================================
    CICFEST UK — styles.css
-   Wireframe / skeleton layout — no colour, grey + outlined
    ===================================================== */
  
  
@@ -1155,6 +1154,64 @@ body {
 .gallery-item:hover video {
   transform: scale(1.04);
 }
+
+/* ////////////////////////////////////////////////////
+   Application PAGE
+//////////////////////////////////////////////////// */
+.vendor-box {
+  text-align: left;
+}
+ 
+.vendor-box p,
+.vendor-box .help {
+  font-family: "Fredoka", sans-serif;
+}
+ 
+.vendor-box .label {
+  font-family: "Fredoka", sans-serif;
+  font-size: 1.05rem;
+}
+ 
+.form-section-title {
+  font-family: "Bungee", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 200;
+  margin: 2rem 0 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 3px solid #F2C40C;
+}
+ 
+/* Radio buttons: one per line */
+.radio-list .radio {
+  display: block;
+  margin: 0.4rem 0;
+  font-family: "Fredoka", sans-serif;
+}
+ 
+.radio-list .radio + .radio {
+  margin-left: 0;
+}
+ 
+/* Input focus — Cameroon green */
+.vendor-box .input:focus,
+.vendor-box .textarea:focus {
+  border-color: #1FB701;
+  box-shadow: 0 0 0 0.125em rgba(31, 183, 1, 0.25);
+}
+ 
+.vendor-submit {
+  font-family: "Bungee", sans-serif;
+  font-weight: 200;
+  width: 100%;
+  margin-top: 1.5rem;
+}
+ 
+/* Spam honeypot field (must stay hidden) */
+.vendor-box .hidden {
+  display: none;
+}
+ 
+
 
 
 /* ////////////////////////////////////////////////////
